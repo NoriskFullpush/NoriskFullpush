@@ -45,7 +45,7 @@
 
 ---
 
-## <img src='https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/handshake.gif' width="80px"> Contact & More Information!
+<!-- ## <img src='https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/handshake.gif' width="80px"> Contact & More Information!
 
 <div align="center">
 <a href="mailto:dlgywns0816@gmail.com">
@@ -54,7 +54,7 @@
 <a href="mailto:hjun1503@ajou.ac.kr">
   <img src="https://img.shields.io/badge/Ajou-hjun1503@ajou.ac.kr-0054A6?style=flat-square&logo=academia&logoColor=white"/>
 </a>
-</div>
+</div> -->
 
 ---
 
