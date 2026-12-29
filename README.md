@@ -1,4 +1,4 @@
-# <div align="center"> Hi, I'm HyoJun 👋
+# <div align="center"> LEE hyojun 👋
 
 ### <div align="center"> **SAP ABAP & Supply Chain Management(SCM) Portfolio**
 
