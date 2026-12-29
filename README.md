@@ -9,10 +9,6 @@
 ## <img src="https://raw.githubusercontent.com/nixin72/nixin72/master/wave.gif" width="50px"></img> About Me
 
 - 🏫 Studying at **Ajou University**
-- 💻 **Passionate ERP Developer:** Focused on **SAP ABAP** development, custom database design, and business logic implementation.
-- 📊 **SCM Process Enthusiast:** Highly interested in Supply Chain Management processes and their integration with SAP Logistics modules (MM, SD, PP).
-- 🛠️ **Modern ABAP Practice:** Exploring **abapGit** to bridge the gap between traditional SAP environments and modern Git-based version control workflows.
-- 🌱 Currently working on **SAP mock implementation** projects to build production-ready enterprise applications.
 
 ---
 
