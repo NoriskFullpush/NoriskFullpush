@@ -1,6 +1,6 @@
 # <div align="center"> Hi, I'm HyoJun 👋
 
-### <div align="center"> **Ajou University student interested in SAP ABAP & Supply Chain Management(SCM)**
+### <div align="center"> **SAP ABAP & Supply Chain Management(SCM) Portfolio**
 
 </div>
 
